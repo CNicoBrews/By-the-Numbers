@@ -1,0 +1,19 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Node
+client/node_modules/
+client/dist/
+
+# Environment
+*.env
+appsettings.*.local.json
+
+# IDE
+.idea/
+.vscode/
+*.swp

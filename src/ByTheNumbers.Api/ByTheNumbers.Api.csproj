@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);1591</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ByTheNumbers.Domain\ByTheNumbers.Domain.csproj" />
+    <ProjectReference Include="..\ByTheNumbers.Business\ByTheNumbers.Business.csproj" />
+    <ProjectReference Include="..\ByTheNumbers.DataAccess\ByTheNumbers.DataAccess.csproj" />
+    <ProjectReference Include="..\ByTheNumbers.Infrastructure\ByTheNumbers.Infrastructure.csproj" />
+    <ProjectReference Include="..\ByTheNumbers.Persistence\ByTheNumbers.Persistence.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="8.0.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+  </ItemGroup>
+
+</Project>
